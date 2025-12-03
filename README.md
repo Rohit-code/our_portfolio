@@ -1,46 +1,112 @@
-<h1 align="center">
-  <img src="./.github/images/demo.gif" width="600"/>
-</h1>
+# Portfolio Website
 
-<h3 align="center">
-  Awwwards Furrow Studio Website Rebuilt
-</h3>
+A modern, award-winning portfolio website built with Next.js, featuring smooth animations, custom cursor interactions, and a beautiful dark/light theme system.
 
-[![Author](https://img.shields.io/badge/author-rodrigogama-brightgreen)](https://github.com/rodrigogama)
-[![Issues](https://img.shields.io/github/issues/rodrigogama/awwwards-rebuilt-furrow)](https://github.com/rodrigogama/awwwards-rebuilt-furrow/issues)
-[![Stars](https://img.shields.io/github/stars/rodrigogama/awwwards-rebuilt-furrow)](https://github.com/rodrigogama/awwwards-rebuilt-furrow/stargazers)
-[![Forks](https://img.shields.io/github/forks/rodrigogama/awwwards-rebuilt-furrow)](https://github.com/rodrigogama/awwwards-rebuilt-furrow/network/members)
-[![Contributors](https://img.shields.io/github/contributors/rodrigogama/awwwards-rebuilt-furrow)](https://github.com/rodrigogama/awwwards-rebuilt-furrow/graphs/contributors)
+## 🚀 Tech Stack
 
----
+- **Next.js 14** - React framework with SSR/SSG
+- **React 18** - UI library
+- **styled-components** - CSS-in-JS styling
+- **Framer Motion** - Professional animations
+- **Context API** - State management
+- **React Intersection Observer** - Scroll-based animations
 
-This project is based on [Akram's](https://github.com/wrongakram) outstanding Awwwards Rebuilt series. You can check it on his [YouTube Channel](https://www.youtube.com/c/WrongAkram/videos).
+## ✨ Features
 
----
+- 🎨 **Dark/Light Theme** - Smooth theme switching with localStorage persistence
+- 🖱️ **Custom Cursor** - Interactive cursor with magnetic effects
+- 🎬 **Video Backgrounds** - Dynamic video content across sections
+- 📱 **Fully Responsive** - Optimized for all screen sizes
+- ⚡ **Smooth Animations** - Professional-grade motion design
+- 🎯 **Interactive Canvas** - Scratch-off reveal effect on hero section
+- 🎭 **Menu Animations** - Full-screen navigation with staggered animations
 
-# 🔥 Live version
-Check it out [here](https://awwwards-rebuilt-furrow.vercel.app)
+## 📋 Project Structure
 
-# ⚛ About the project
-This project is built using Nextjs, Context API, styled-components, framer-motion, canvas and more!
+```
+├── components/     # Reusable React components
+├── context/        # React Context providers (Theme, Cursor, Menu)
+├── hooks/          # Custom React hooks
+├── pages/          # Next.js pages and API routes
+├── public/         # Static assets (videos, fonts, images)
+├── styles/         # Global styles, themes, and shared styles
+└── utils/          # Utility functions and constants
+```
 
-# 💻 Running the project
+## 💻 Getting Started
 
-### With Yarn
+### Prerequisites
 
+- Node.js 16+ installed
+- npm or yarn package manager
+
+### Installation
+
+1. Clone the repository:
 ```bash
+git clone https://github.com/Rohit-code/our_portfolio.git
+cd our_portfolio
+```
+
+2. Install dependencies:
+```bash
+npm install
+# or
+yarn install
+```
+
+3. Run the development server:
+```bash
+npm run dev
+# or
 yarn dev
 ```
 
-### With NPM
+4. Open [http://localhost:3000](http://localhost:3000) in your browser
+
+### Build for Production
+
 ```bash
-npm run dev
+npm run build
+npm start
 ```
 
-# 📗 License
+## 🎯 Key Sections
 
-Released in 2020
+1. **Banner** - Hero section with canvas eraser effect and video background
+2. **Content** - Company tagline and mission statement
+3. **Featured Projects** - Interactive project showcase with video previews
+4. **About** - Services accordion and team information
+5. **Contact** - Contact information and social media links
 
-This project is under the [MIT license](https://github.com/rodrigogama/awwwards-rebuilt-furrow/blob/main/LICENSE).
+## 👥 Team
 
-Made with 🖤 by [Rodrigo Gama](https://github.com/rodrigogama)
+- **Sahil Singaraju** - CEO
+- **Rohit Boni** - CTO
+
+## 📞 Contact
+
+- **Email:** sahil.singaraju1975@gmail.com
+- **Phone:** +91 94400 84959
+- **Location:** Chinna Waltair, Visakhapatnam, 530016
+
+## 🛠️ Development
+
+The project uses:
+- **ESLint** for code linting
+- **Prettier** for code formatting
+- **Husky** for pre-commit hooks
+- **lint-staged** for staged files linting
+
+Code is automatically formatted and linted before each commit.
+
+## 📱 Browser Support
+
+- Chrome (latest)
+- Firefox (latest)
+- Safari (latest)
+- Edge (latest)
+
+---
+
+Built with 💙 by our team
